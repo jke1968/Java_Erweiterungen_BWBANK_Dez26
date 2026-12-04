@@ -1,0 +1,4 @@
+Übung HKW05
+===========
+
+Ergänzen Sie den Ofencontroller um eine Methode "startWebService". Mit Hilfe des WebServices soll ein API angeboten werden, mit dem man per http requests Material verbrennen kann und die aktuelle Ofentemperatur abfragen kann.

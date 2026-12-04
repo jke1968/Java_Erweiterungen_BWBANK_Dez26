@@ -1,0 +1,4 @@
+Übung JUNit
+===========
+
+Erstellen Sie in der JUnit Testklasse im HKW04 Projekt eine Testmethode, die eine Methode einer Anwendungsklasse (OfenController, DBController, ... o.ä) testet.

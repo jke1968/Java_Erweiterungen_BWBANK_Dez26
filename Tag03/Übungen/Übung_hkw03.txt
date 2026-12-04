@@ -1,0 +1,8 @@
+Übung Java Collection Framework
+==========================
+
+
+a) Fügen Sie dem Ofencontroller eine HashMap hinzu, in der logische Namen (z.B. "HOE") auf Materialstrings (z.B. "de.hkw.brennelemente.Holz;Eiche") abgebildet werden. Die HashMap soll im Konstruktor des Ofencontrollers mit einigen Einträgen initialisiert werden. Erstellen Sie dann eine Methode "verbrenneInteraktivAusHashmap()", in der der Benutzer aufgefordert wird, einen logischen Namen einzugeben, anhand dessen dann das Material in den Ofen geladen wird.
+
+b) Fügen Sie dem Ofencontroller nun eine Methode "verbrenneSortiert()" hinzu, in der die Materialien aus der HashMap aus a) gelesen werden und zunächst in eine ArrayList geschrieben werden. Die ArrayList soll dann nach Brennwert sortiert werden und schliesslich soll der Ofen mit allen Materialien aus der ArrayList beladen werden. 
+

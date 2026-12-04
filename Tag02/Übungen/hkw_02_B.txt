@@ -1,0 +1,23 @@
+Übung hkw 02_B
+==============
+
+Erweitern Sie das Heizkraftwerk folgendermassen:
+
+a)
+
+Erstellen Sie eine Klasse "hkw.util.ObjectFactory" mit folgenden Methoden:
+
+public Object create (String classname)
+-> erzeugt ein Objekt der Klasse <classname> mit Hilfe des default-Konstruktors
+
+public Object create (String classname, String type)
+-> erzeugt ein Objekt der Klasse <classname> mit Hilfe des Konstruktors,
+der einen Parameter vom Typ String akzeptiert
+ 
+b)
+
+Erstellen Sie in der Klasse "OfenController" eine neue Methode "verbrenneInteraktiv"
+
+In dieser Methode soll der Benutzer in einer Schleife aufgefordert werden, einen Materialnamen und einen Typnamen einzugeben.
+ Mit Hilfe der Klasse "ObjectFactory" aus a) soll dann ein passendes Objekt erzeugt und damit der Ofen beladen werden. Gibt der Benutzer "EXIT" ein, dann soll die Methode beendet werden. 
+ 

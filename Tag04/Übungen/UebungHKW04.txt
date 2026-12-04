@@ -1,0 +1,21 @@
+Übung hkw04
+===========
+
+a)
+Erweitern Sie die Heizkraftwerk-Applikation so, dass die Brennmaterialien jetzt interaktiv aus einer
+ Datenbanktabelle gelesen werden können, d.h. der Benutzer gibt einen logischen Namen ein ("HOE","SOC" etc..)
+ und der dazugehörige String("hkw.brennelemente.Holz;Eiche","hkw.brennelemente.Sofa;Cord" etc...) 
+wird dann aus einer Datenbanktabelle gelesen, in ein brennbares oder nicht-brennbares Material konvertiert
+ und dann in den Ofen geladen. 
+
+-> Neue Methode in OfenController -> verbrenneInteraktivVonDB()
+
+b)
+Ausserdem soll jeder Verbrennvorgang in einer Datenbanktabelle protokolliert werden (Username,Material,Zeitpunkt)
+
+-> Neue Methode in OfenController -> schreibeLogeintrag()
+
+new java.sql.Timestamp(new Date().getTime())
+
+
+
